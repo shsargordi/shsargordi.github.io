@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shsargordi.github.io/sitemap.xml

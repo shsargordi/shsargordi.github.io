@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shima Sargordi</title>
+<meta name="claude:search" content="A personal portfolio website for an AI and machine learning engineer, with a white header, a profile photo, a light grey row of key results, illustrated project and research entries, experience, education, skills and contact links. Similar to an academic homepage or a developer portfolio and online résumé.">
+<meta name="description" content="Shima Sargordi is an AI / ML engineer in Montreal building LLM applications (RAG, QLoRA fine-tuning, AI agents) and deep learning for 3D medical imaging. Projects, research, experience and CV.">
+<meta name="author" content="Shima Sargordi">
+<link rel="canonical" href="https://shsargordi.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Shima Sargordi, AI / ML Engineer">
+<meta property="og:description" content="LLM applications, RAG, QLoRA fine-tuning and deep learning for medical imaging. Montreal.">
+<meta property="og:url" content="https://shsargordi.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1772d0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231772d0'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' fill='%23ffffff' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shima Sargordi",
+  "jobTitle": "AI / ML Engineer",
+  "url": "https://shsargordi.github.io/",
+  "email": "mailto:sh.sargordi@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Montreal", "addressRegion": "QC", "addressCountry": "CA"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Polytechnique Montréal"},
+  "knowsAbout": ["Machine learning", "Large language models", "Retrieval-augmented generation", "QLoRA fine-tuning", "AI agents", "Medical image analysis", "Diffusion models", "PyTorch"],
+  "sameAs": ["https://github.com/shsargordi", "https://www.linkedin.com/in/shima-sargordi-6486597a"]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Shima Sargordi<span>.</span></a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="https://github.com/shsargordi">GitHub</a></li>
+      <!-- CV placeholder: add cv.pdf to this folder and this button works. -->
+      <li><a class="cv" href="cv.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="open"><i></i>Open to AI / ML engineering roles in Canada</div>
+      <h1>Shima Sargordi</h1>
+      <div class="role">AI / ML Engineer, Montreal</div>
+      <p>I build machine learning systems end to end, from messy data to evaluated models in production. At <a href="https://www.polymtl.ca/">Polytechnique Montréal</a> and <a href="https://www.chumontreal.qc.ca/crchum">CRCHUM</a> I developed deep learning models for 3D medical imaging: MRI-to-CT synthesis and image registration for head and neck cancer radiotherapy.</p>
+      <p>Today I build LLM applications: retrieval-augmented generation with reranking and evaluation, QLoRA fine-tuning and multi-agent systems, shipped with FastAPI, tests and CI/CD.</p>
+      <div class="btns">
+        <a class="btn main" href="cv.pdf"><svg viewBox="0 0 24 24"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3zM4 19h16v2H4z"/></svg>Download CV</a>
+        <a class="btn ghost" href="https://github.com/shsargordi"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/shima-sargordi-6486597a"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+        <a class="btn ghost" href="mailto:sh.sargordi@gmail.com"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.6V17h16V7.6l-8 5.6-8-5.6zM6 7l6 4.2L18 7H6z"/></svg>Email</a>
+      </div>
+    </div>
+
+    <div class="face">
+      <b>SS</b>
+      <img id="photo" src="photo.jpg" alt="Shima Sargordi" onerror="this.remove()">
+    </div>
+  </div>
+</header>
+
+<section class="figs" aria-label="Key results">
+  <div class="wrap">
+    <div><strong>69%</strong><span>lower 3D image alignment error than conventional baselines</span></div>
+    <div><strong>45%</strong><span>lower error in MRI-to-CT synthesis, with 30% lower dose error</span></div>
+    <div><strong>55%</strong><span>lower price-prediction error after QLoRA fine-tuning of <span style="white-space:nowrap">Llama-3.2-3B</span></span></div>
+    <div><strong>338</strong><span>patient cases curated into one multimodal 3D imaging dataset</span></div>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="items">
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Documents searched and ranked">
+          <rect width="240" height="160" fill="#1772d0"/>
+          <rect x="30" y="36" width="64" height="84" rx="6" fill="#a9d0f5"/>
+          <rect x="40" y="28" width="64" height="84" rx="6" fill="#fff"/>
+          <path d="M52 48h40M52 60h40M52 72h30M52 84h40M52 96h24" stroke="#1772d0" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="102" cy="104" r="20" fill="none" stroke="#f09228" stroke-width="7"/>
+          <path d="M116 118l16 16" stroke="#f09228" stroke-width="9" stroke-linecap="round"/>
+          <rect x="150" y="40" width="64" height="14" rx="7" fill="#ffc46b"/>
+          <rect x="150" y="64" width="50" height="14" rx="7" fill="#ffc46b" opacity=".8"/>
+          <rect x="150" y="88" width="36" height="14" rx="7" fill="#ffc46b" opacity=".6"/>
+          <rect x="150" y="112" width="22" height="14" rx="7" fill="#ffc46b" opacity=".4"/>
+        </svg></div>
+        <div>
+          <h3><a href="https://github.com/shsargordi/RAG-knowledge-assistant">RAG Knowledge Assistant</a></h3>
+          <div class="when">2026</div>
+          <ul>
+            <li>Semantic retrieval assistant with query rewriting and LLM-based reranking, comparing a LangChain baseline against a custom pipeline, with multi-provider inference (OpenAI, Groq, Ollama) through LiteLLM.</li>
+            <li>Served as a REST API with FastAPI, automated tests and Swagger docs; GitHub Actions runs linting and tests on every push.</li>
+            <li>150-query evaluation harness across 7 question types: MRR 0.76, nDCG 0.77 and 91.9% keyword coverage on retrieval, with LLM-judged answer accuracy of 4.3/5.</li>
+          </ul>
+          <ul class="tags"><li>FastAPI</li><li>LangChain</li><li>ChromaDB</li><li>LiteLLM</li><li>GitHub Actions</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/RAG-knowledge-assistant">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Low-rank matrices and a price tag">
+          <rect width="240" height="160" fill="#ffc46b"/>
+          <g fill="#1772d0">
+            <rect x="26" y="34" width="16" height="16" rx="3"/><rect x="46" y="34" width="16" height="16" rx="3"/><rect x="66" y="34" width="16" height="16" rx="3"/><rect x="86" y="34" width="16" height="16" rx="3"/>
+            <rect x="26" y="54" width="16" height="16" rx="3"/><rect x="46" y="54" width="16" height="16" rx="3" opacity=".6"/><rect x="66" y="54" width="16" height="16" rx="3"/><rect x="86" y="54" width="16" height="16" rx="3" opacity=".6"/>
+            <rect x="26" y="74" width="16" height="16" rx="3" opacity=".6"/><rect x="46" y="74" width="16" height="16" rx="3"/><rect x="66" y="74" width="16" height="16" rx="3" opacity=".6"/><rect x="86" y="74" width="16" height="16" rx="3"/>
+            <rect x="26" y="94" width="16" height="16" rx="3"/><rect x="46" y="94" width="16" height="16" rx="3"/><rect x="66" y="94" width="16" height="16" rx="3"/><rect x="86" y="94" width="16" height="16" rx="3" opacity=".6"/>
+          </g>
+          <path d="M112 72h12M112 80h12" stroke="#0f4f91" stroke-width="4" stroke-linecap="round"/>
+          <rect x="134" y="34" width="14" height="76" rx="4" fill="#f09228"/>
+          <rect x="154" y="34" width="56" height="14" rx="4" fill="#f09228"/>
+          <path d="M160 72h36l14 14-14 14h-36z" fill="#fff"/>
+          <circle cx="198" cy="86" r="4" fill="#ffc46b"/>
+          <path d="M168 86h18" stroke="#1772d0" stroke-width="4" stroke-linecap="round"/>
+        </svg></div>
+        <div>
+          <h3><a href="https://github.com/shsargordi/qlora-price-predictor">QLoRA Price Predictor</a></h3>
+          <div class="when">2026</div>
+          <p>Fine-tuned Llama-3.2-3B with 4-bit QLoRA to predict product prices from their text descriptions, and published the adapter to the Hugging Face Hub.</p>
+          <ul class="tags"><li>PyTorch</li><li>PEFT / LoRA</li><li>bitsandbytes</li><li>TRL</li><li>Hugging Face Hub</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/qlora-price-predictor">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="A planning agent connected to specialist agents">
+          <rect width="240" height="160" fill="#f09228"/>
+          <path d="M120 80L52 42M120 80L188 42M120 80L52 122M120 80L188 122" stroke="#fff" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <circle cx="120" cy="80" r="30" fill="#fff"/>
+          <circle cx="120" cy="80" r="14" fill="#1772d0"/>
+          <circle cx="52" cy="42" r="18" fill="#ffc46b"/>
+          <circle cx="188" cy="42" r="18" fill="#1772d0"/>
+          <circle cx="52" cy="122" r="18" fill="#1772d0"/>
+          <circle cx="188" cy="122" r="18" fill="#ffc46b"/>
+          <rect x="178" y="112" width="20" height="14" rx="3" fill="#1772d0"/>
+          <path d="M178 114l10 7 10-7" stroke="#ffc46b" stroke-width="2.5" fill="none"/>
+        </svg></div>
+        <div>
+          <h3>Multi-Agent Deal-Hunting System</h3>
+          <div class="when">2026, in progress</div>
+          <p>A planning agent orchestrates specialised pricing and evaluation agents, with persistent memory and tool-based notifications, to find good deals autonomously.</p>
+          <ul class="tags"><li>OpenAI API</li><li>Autonomous agents</li><li>Agent memory</li><li>Tool use</li></ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="A generated image and a sound wave">
+          <rect width="240" height="160" fill="#0f4f91"/>
+          <rect x="24" y="28" width="112" height="104" rx="10" fill="#fff"/>
+          <rect x="32" y="36" width="96" height="88" rx="6" fill="#a9d0f5"/>
+          <circle cx="104" cy="60" r="12" fill="#ffc46b"/>
+          <path d="M32 124l30-42 22 26 14-14 30 30z" fill="#1772d0"/>
+          <path d="M70 124l28-28 30 28z" fill="#f09228"/>
+          <g stroke="#ffc46b" stroke-width="7" stroke-linecap="round">
+            <path d="M158 70v20M172 54v52M186 64v32M200 44v72M214 62v36"/>
+          </g>
+        </svg></div>
+        <div>
+          <h3><a href="https://github.com/shsargordi/Image-and-Voice-generation-using-Hugging-Face">Hugging Face Multimodal AI Inference</a></h3>
+          <div class="when">2026</div>
+          <p>Inference workflows for sentiment analysis, question answering, summarisation, translation, zero-shot classification and text generation, plus image generation (SDXL Turbo, Stable Diffusion XL, FLUX), text-to-speech and speech-to-text.</p>
+          <ul class="tags"><li>Transformers</li><li>Diffusers</li><li>Datasets</li><li>Google Colab</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/Image-and-Voice-generation-using-Hugging-Face">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="A web page summarised into a short card">
+          <rect width="240" height="160" fill="#a9d0f5"/>
+          <rect x="20" y="26" width="110" height="108" rx="8" fill="#fff"/>
+          <rect x="20" y="26" width="110" height="18" rx="8" fill="#1772d0"/>
+          <circle cx="31" cy="35" r="3" fill="#f09228"/><circle cx="41" cy="35" r="3" fill="#ffc46b"/>
+          <path d="M32 58h86M32 70h80M32 82h86M32 94h70M32 106h86M32 118h60" stroke="#a9d0f5" stroke-width="5" stroke-linecap="round"/>
+          <path d="M140 80h22m-8-8 8 8-8 8" stroke="#0f4f91" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="172" y="52" width="52" height="56" rx="8" fill="#f09228"/>
+          <path d="M182 70h32M182 82h22M182 94h28" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        </svg></div>
+        <div>
+          <h3><a href="https://github.com/shsargordi/llm-apps-with-gradio">LLM Web Summarisation and Query Apps</a></h3>
+          <div class="when">2026</div>
+          <p>Prompt-engineered API workflows for summarising websites and answering price questions in natural language, with Gradio interfaces running on GPT models or locally through Ollama.</p>
+          <ul class="tags"><li>OpenAI GPT</li><li>Ollama</li><li>Gradio</li><li>Prompt engineering</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/llm-apps-with-gradio">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Robots moving around a circular perimeter">
+          <rect width="240" height="160" fill="#1772d0"/>
+          <circle cx="120" cy="80" r="54" fill="none" stroke="#ffc46b" stroke-width="4" stroke-dasharray="6 8"/>
+          <circle cx="120" cy="80" r="16" fill="#a9d0f5"/>
+          <circle cx="120" cy="80" r="6" fill="#0f4f91"/>
+          <g fill="#f09228">
+            <rect x="108" y="14" width="24" height="18" rx="4"/><rect x="164" y="68" width="24" height="18" rx="4"/>
+            <rect x="108" y="128" width="24" height="18" rx="4"/><rect x="52" y="68" width="24" height="18" rx="4"/>
+          </g>
+          <g fill="#fff"><circle cx="114" cy="23" r="3"/><circle cx="170" cy="77" r="3"/><circle cx="114" cy="137" r="3"/><circle cx="58" cy="77" r="3"/></g>
+        </svg></div>
+        <div>
+          <h3>Vision-Based Robot Formation Control</h3>
+          <div class="when">2017</div>
+          <p>A real-time vision feedback controller that detected circular targets and coordinated several robots to move in sync along a moving perimeter.</p>
+          <ul class="tags"><li>OpenCV</li><li>Real-time computer vision</li><li>Robotics</li></ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="items">
+
+      <article class="item paper">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Noise turning into a scan slice">
+          <rect width="240" height="160" fill="#0f4f91"/>
+          <g fill="#a9d0f5">
+            <circle cx="24" cy="30" r="3"/><circle cx="40" cy="52" r="4"/><circle cx="22" cy="78" r="3"/><circle cx="44" cy="96" r="5"/><circle cx="26" cy="122" r="3"/><circle cx="56" cy="128" r="3"/>
+            <circle cx="62" cy="34" r="3"/><circle cx="70" cy="70" r="4"/><circle cx="60" cy="104" r="3"/><circle cx="84" cy="48" r="3" opacity=".7"/><circle cx="88" cy="118" r="3" opacity=".7"/><circle cx="98" cy="82" r="3" opacity=".5"/>
+          </g>
+          <ellipse cx="168" cy="80" rx="52" ry="58" fill="#1772d0" stroke="#ffc46b" stroke-width="7"/>
+          <ellipse cx="168" cy="84" rx="34" ry="40" fill="#a9d0f5"/>
+          <path d="M146 92q22 18 44 0" stroke="#f09228" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <circle cx="156" cy="70" r="6" fill="#0f4f91"/><circle cx="180" cy="70" r="6" fill="#0f4f91"/>
+        </svg></div>
+        <div>
+          <h3>Diffusion-based image synthesis for deformable MRI-to-CBCT registration in head and neck radiotherapy <span class="badge">Under review</span></h3>
+          <div class="when">Medical Physics</div>
+          <p>Uses diffusion-generated synthetic images to bridge the gap between MRI and cone-beam CT, so the two can be aligned more accurately when radiotherapy plans are adapted during treatment.</p>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="An MRI slice turned into a CT slice">
+          <rect width="240" height="160" fill="#1772d0"/>
+          <ellipse cx="66" cy="80" rx="42" ry="52" fill="#a9d0f5"/>
+          <ellipse cx="66" cy="82" rx="28" ry="36" fill="#d9ebfc"/>
+          <path d="M52 70q14 10 28 0M50 96q16 10 32 0" stroke="#1772d0" stroke-width="3" fill="none"/>
+          <path d="M112 80h18m-7-7 7 7-7 7" stroke="#ffc46b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="180" cy="80" rx="42" ry="52" fill="#0f4f91"/>
+          <ellipse cx="180" cy="80" rx="38" ry="48" fill="none" stroke="#fff" stroke-width="7"/>
+          <ellipse cx="180" cy="84" rx="22" ry="28" fill="#3d86d6"/>
+          <path d="M170 116h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="198" cy="54" r="8" fill="#f09228" opacity=".85"/>
+        </svg></div>
+        <div>
+          <h3>Cross-modality image synthesis with GANs and diffusion models</h3>
+          <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
+          <p>Moved from GAN-based to transformer-based diffusion models for generating synthetic CT from MRI, validated with 5-fold cross-validation on public and private datasets across several anatomical regions. Improved SSIM and PSNR as well as error, and checked that radiotherapy dose computed on the synthetic CT stays accurate, so the gains hold beyond image-similarity metrics.</p>
+          <ul class="tags"><li>PyTorch</li><li>Diffusion models</li><li>GANs</li><li>MONAI</li><li>Dose evaluation</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/MRI-to-CT-CT-to-MRI-synthesis">Synthesis code</a><a href="https://github.com/shsargordi/doseCalculation">Dose evaluation code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="A regular grid deformed into a warped grid">
+          <rect width="240" height="160" fill="#ffc46b"/>
+          <g stroke="#1772d0" stroke-width="3" fill="none">
+            <path d="M24 34h76M24 58h76M24 82h76M24 106h76M24 130h76M24 34v96M43 34v96M62 34v96M81 34v96M100 34v96"/>
+          </g>
+          <path d="M108 82h18m-7-7 7 7-7 7" stroke="#0f4f91" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <g stroke="#f09228" stroke-width="3.5" fill="none">
+            <path d="M138 34q38 10 76 0M138 58q38 22 76 0M138 82q38 26 76 0M138 106q38 18 76 0M138 130q38 6 76 0"/>
+            <path d="M138 34q-6 48 0 96M157 34q8 48 0 96M176 34q16 48 0 96M195 34q8 48 0 96M214 34q-6 48 0 96"/>
+          </g>
+        </svg></div>
+        <div>
+          <h3>3D image registration with CNN and transformer models</h3>
+          <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
+          <p>Benchmarked semi-supervised and unsupervised CNN and transformer registration models, including cross-attention, against conventional methods (Elastix, NiftyReg) with 5-fold cross-validation on public and private CT and CBCT datasets. The results generalised to other anatomy, reaching 86.9% Dice on an independent public dataset.</p>
+          <ul class="tags"><li>Deformable registration</li><li>Transformers</li><li>Elastix</li><li>NiftyReg</li><li>SLURM</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/XMorpher-registration">XMorpher</a><a href="https://github.com/shsargordi/PC-Reg-RT">PC-Reg-RT</a><a href="https://github.com/shsargordi/NiftyReg">NiftyReg</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Scan files merged into one 3D volume">
+          <rect width="240" height="160" fill="#f09228"/>
+          <rect x="22" y="30" width="46" height="58" rx="5" fill="#ffc46b"/>
+          <rect x="30" y="50" width="46" height="58" rx="5" fill="#a9d0f5"/>
+          <rect x="38" y="70" width="46" height="58" rx="5" fill="#fff"/>
+          <path d="M48 88h26M48 98h20M48 108h26" stroke="#1772d0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M98 80h22m-8-8 8 8-8 8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M140 60l36-20 36 20v44l-36 20-36-20z" fill="#1772d0"/>
+          <path d="M140 60l36 20 36-20M176 80v44" stroke="#a9d0f5" stroke-width="3" fill="none"/>
+          <path d="M140 60l36-20 36 20-36 20z" fill="#0f4f91"/>
+        </svg></div>
+        <div>
+          <h3>Multimodal imaging data pipeline</h3>
+          <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
+          <p>Built an end-to-end pipeline that converts DICOM CT, CBCT, MRI, segmentations and dose plans to NIfTI, standardises intensity and geometry, and aligns every modality into one reference space. Quality control kept SSIM at 0.88 or above, giving clean, consistent inputs for modelling and evaluation.</p>
+          <ul class="tags"><li>SimpleITK</li><li>NiBabel</li><li>TorchIO</li><li>TotalSegmentator</li><li>3D Slicer</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/DICOM-to-NIFTI-">DICOM to NIfTI</a><a href="https://github.com/shsargordi/CT-segmentation-with-TotalSegmentator">CT segmentation</a></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="rows">
+      <div class="row">
+        <div class="logo" style="background:#1772d0">PM</div>
+        <div>
+          <div class="top"><h3>Graduate Research Assistant</h3><span class="dates">2023 – 2026</span></div>
+          <div class="org">MedICAL Team, Polytechnique Montréal and CRCHUM, supervised by Prof. Samuel Kadoury</div>
+          <p>The lab builds AI for diagnostic and image-guided interventional medicine, from radiotherapy planning to survival prediction. I developed and benchmarked deep learning models for MRI-to-synthetic-CT generation and deformable image registration to support adaptive radiotherapy for head and neck cancer.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="logo" style="background:#f09228">AU</div>
+        <div>
+          <div class="top"><h3>Lecturer, Computer Engineering</h3><span class="dates">2021 – 2022</span></div>
+          <div class="org">Azad University of Shahr-e-Rey</div>
+          <ul>
+            <li>Designed and taught Artificial Intelligence and Specialised English courses for more than 300 undergraduate engineering students each term, including lectures, assignments and exams.</li>
+            <li>Led the redesign of the Artificial Intelligence syllabus, adding hands-on machine learning assignments in Python.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="rows">
+      <div class="row">
+        <div class="logo" style="background:#1772d0">PM</div>
+        <div>
+          <div class="top"><h3>Master of Computer and Software Engineering</h3><span class="dates">2023 – 2026</span></div>
+          <div class="org">Polytechnique Montréal</div>
+          <p>GPA 3.6/4.0, with a graduate research scholarship. Courses included Representation Learning (Université de Montréal and Mila), Machine Learning, and Image Processing and 3D Reconstruction from Medical Images.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="logo" style="background:#ffc46b;color:#0f4f91">AI</div>
+        <div>
+          <div class="top"><h3>AI Engineer Core Track</h3><span class="dates">Certificate</span></div>
+          <div class="org">LLM engineering, RAG, QLoRA and AI agents</div>
+          <p><a href="http://ude.my/UC-6935ac3d-2b52-48ba-9dc8-4a71947f4f2d">View certificate</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill" style="--c:#1772d0"><h3>Languages</h3><ul class="tags"><li>Python</li><li>SQL</li><li>C / C++ / C#</li><li>MATLAB</li><li>Bash</li></ul></div>
+      <div class="skill" style="--c:#f09228"><h3>Machine learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>Transformers</li><li>GANs</li><li>Diffusion models</li><li>U-Net</li><li>OpenCV</li><li>NumPy / Pandas</li></ul></div>
+      <div class="skill" style="--c:#ffc46b"><h3>LLMs and agents</h3><ul class="tags"><li>RAG</li><li>QLoRA / PEFT</li><li>Hugging Face</li><li>LangChain</li><li>ChromaDB</li><li>LiteLLM</li><li>Ollama</li><li>AI agents</li></ul></div>
+      <div class="skill" style="--c:#a9d0f5"><h3>Medical imaging</h3><ul class="tags"><li>MONAI</li><li>SimpleITK</li><li>NiBabel</li><li>TorchIO</li><li>Elastix</li><li>NiftyReg</li><li>TotalSegmentator</li><li>3D Slicer</li></ul></div>
+      <div class="skill" style="--c:#0f4f91"><h3>Engineering and cloud</h3><ul class="tags"><li>FastAPI</li><li>REST APIs</li><li>Pytest</li><li>Docker</li><li>Git and CI/CD</li><li>AWS</li><li>SLURM</li><li>Compute Canada</li><li>Linux</li></ul></div>
+      <div class="skill" style="--c:#f09228"><h3>Spoken languages</h3><ul class="tags"><li>English, fluent</li><li>French, B2 and improving</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <h3>Contact</h3>
+      <p><a href="mailto:sh.sargordi@gmail.com">sh.sargordi@gmail.com</a></p>
+      <p>Montreal, Quebec, Canada</p>
+    </div>
+    <div>
+      <h3>Find me online</h3>
+      <div class="social">
+        <a href="https://github.com/shsargordi" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+        <a href="https://www.linkedin.com/in/shima-sargordi-6486597a" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+        <a href="mailto:sh.sargordi@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.6V17h16V7.6l-8 5.6-8-5.6zM6 7l6 4.2L18 7H6z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3>Curriculum vitae</h3>
+      <p>The full CV as a PDF.</p>
+      <p><a href="cv.pdf">Download CV</a></p>
+    </div>
+    <p class="fine">© 2026 Shima Sargordi</p>
+  </div>
+</footer>
+
+<script>
+{
+  const img = document.getElementById('photo');
+  if (img && img.complete && !img.naturalWidth) img.remove();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Kept on this computer only
+cv.tex
+photo-original.png
+.DS_Store
+*.aux
+*.log
+*.out
