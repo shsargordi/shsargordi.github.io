@@ -46,7 +46,8 @@ nav ul a.cv:hover{background:#d97c12;color:#fff}
 .hero{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:180px minmax(0,1fr);gap:28px;align-items:start;padding-block:36px}
 .hero h1{font-size:30px;font-weight:700;color:var(--head)}
-.hero .role{font:500 18px "Roboto",sans-serif;color:var(--coral-ink);margin:4px 0 14px}
+.hero .role{font:500 18px "Roboto",sans-serif;color:var(--coral-ink);margin:0 0 12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero p{font-size:16px}
 .open{display:inline-flex;align-items:center;gap:10px;background:var(--chip);color:var(--head);border-radius:999px;padding:3px 12px 3px 10px;font-weight:500;font-size:14px;margin-bottom:12px}
 .open i{width:10px;height:10px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px rgba(240,146,40,.3)}
