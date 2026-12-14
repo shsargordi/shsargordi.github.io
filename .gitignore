@@ -5,3 +5,10 @@ photo-original.png
 *.aux
 *.log
 *.out
+
+# Source images kept on this computer
+RAG.png
+Registration.png
+synthesis.png
+dose cal.png
+register.png

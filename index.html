@@ -208,24 +208,24 @@
       </article>
 
       <article class="item">
-        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="An MRI slice turned into a CT slice">
-          <rect width="240" height="160" fill="#1772d0"/>
-          <ellipse cx="66" cy="80" rx="42" ry="52" fill="#a9d0f5"/>
-          <ellipse cx="66" cy="82" rx="28" ry="36" fill="#d9ebfc"/>
-          <path d="M52 70q14 10 28 0M50 96q16 10 32 0" stroke="#1772d0" stroke-width="3" fill="none"/>
-          <path d="M112 80h18m-7-7 7 7-7 7" stroke="#ffc46b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <ellipse cx="180" cy="80" rx="42" ry="52" fill="#0f4f91"/>
-          <ellipse cx="180" cy="80" rx="38" ry="48" fill="none" stroke="#fff" stroke-width="7"/>
-          <ellipse cx="180" cy="84" rx="22" ry="28" fill="#3d86d6"/>
-          <path d="M170 116h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-          <circle cx="198" cy="54" r="8" fill="#f09228" opacity=".85"/>
-        </svg></div>
+        <div class="thumb fit"><img src="images/mri-to-ct-synthesis.jpg" alt="Synthetic CT from MRI with CGAN, FCGAN and MC-IDDPM, with difference maps" loading="lazy"></div>
         <div>
-          <h3>Cross-modality image synthesis with GANs and diffusion models</h3>
+          <h3><a href="https://github.com/shsargordi/MRI-to-CT-CT-to-MRI-synthesis">Cross-modality image synthesis with GANs and diffusion models</a></h3>
           <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
-          <p>Moved from GAN-based to transformer-based diffusion models for generating synthetic CT from MRI, validated with 5-fold cross-validation on public and private datasets across several anatomical regions. Improved SSIM and PSNR as well as error, and checked that radiotherapy dose computed on the synthetic CT stays accurate, so the gains hold beyond image-similarity metrics.</p>
-          <ul class="tags"><li>PyTorch</li><li>Diffusion models</li><li>GANs</li><li>MONAI</li><li>Dose evaluation</li></ul>
-          <div class="links"><a href="https://github.com/shsargordi/MRI-to-CT-CT-to-MRI-synthesis">Synthesis code</a><a href="https://github.com/shsargordi/doseCalculation">Dose evaluation code</a></div>
+          <p>Moved from GAN-based to transformer-based diffusion models for generating synthetic CT from MRI, validated with 5-fold cross-validation on public and private datasets across several anatomical regions, improving MAE, SSIM and PSNR.</p>
+          <ul class="tags"><li>PyTorch</li><li>Diffusion models</li><li>GANs</li><li>MONAI</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/MRI-to-CT-CT-to-MRI-synthesis">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb fit"><img src="images/dose-calculation.jpg" alt="Radiotherapy dose on real CT and on synthetic CT" loading="lazy"></div>
+        <div>
+          <h3><a href="https://github.com/shsargordi/doseCalculation">Dose calculation on synthetic CT</a></h3>
+          <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
+          <p>Head and neck radiotherapy dose prediction on real CT, synthetic CT and CBCT, with DVH error and dose MAE evaluation, to check that synthetic CT is accurate enough for treatment planning, beyond image-similarity metrics.</p>
+          <ul class="tags"><li>Radiotherapy</li><li>Dose prediction</li><li>DVH</li><li>Synthetic CT</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/doseCalculation">Code</a></div>
         </div>
       </article>
 
