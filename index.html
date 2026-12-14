@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shima Sargordi</title>
-<meta name="claude:search" content="A personal portfolio website for an AI and machine learning engineer, with a white header, a profile photo, a light grey row of key results, illustrated project and research entries, experience, education, skills and contact links. Similar to an academic homepage or a developer portfolio and online résumé.">
-<meta name="description" content="Shima Sargordi is an AI / ML engineer in Montreal building LLM applications (RAG, QLoRA fine-tuning, AI agents) and deep learning for 3D medical imaging. Projects, research, experience and CV.">
+<meta name="claude:search" content="A personal portfolio website for an AI and machine learning engineer, with a white header, a profile photo, illustrated project and research entries, experience, education, skills and contact links. Similar to an academic homepage or a developer portfolio and online résumé.">
+<meta name="description" content="Shima Sargordi is an AI / ML engineer in Montreal building LLM applications (RAG, QLoRA fine-tuning, AI agents) and deep learning for 3D medical imaging. Projects, research and experience.">
 <meta name="author" content="Shima Sargordi">
 <link rel="canonical" href="https://shsargordi.github.io/">
 <meta property="og:type" content="profile">
@@ -47,8 +47,6 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="https://github.com/shsargordi">GitHub</a></li>
-      <!-- CV placeholder: add cv.pdf to this folder and this button works. -->
-      <li><a class="cv" href="cv.pdf">CV</a></li>
     </ul>
   </div>
 </nav>
@@ -62,7 +60,6 @@
       <p>I build machine learning systems end to end, from messy data to evaluated models in production. At <a href="https://www.polymtl.ca/">Polytechnique Montréal</a> and <a href="https://www.chumontreal.qc.ca/crchum">CRCHUM</a> I developed deep learning models for 3D medical imaging: MRI-to-CT synthesis and image registration for head and neck cancer radiotherapy.</p>
       <p>Today I build LLM applications: retrieval-augmented generation with reranking and evaluation, QLoRA fine-tuning and multi-agent systems, shipped with FastAPI, tests and CI/CD.</p>
       <div class="btns">
-        <a class="btn main" href="cv.pdf"><svg viewBox="0 0 24 24"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3zM4 19h16v2H4z"/></svg>Download CV</a>
         <a class="btn ghost" href="https://github.com/shsargordi"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/shima-sargordi-6486597a"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
         <a class="btn ghost" href="mailto:sh.sargordi@gmail.com"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.6V17h16V7.6l-8 5.6-8-5.6zM6 7l6 4.2L18 7H6z"/></svg>Email</a>
@@ -75,15 +72,6 @@
     </div>
   </div>
 </header>
-
-<section class="figs" aria-label="Key results">
-  <div class="wrap">
-    <div><strong>69%</strong><span>lower 3D image alignment error than conventional baselines</span></div>
-    <div><strong>45%</strong><span>lower error in MRI-to-CT synthesis, with 30% lower dose error</span></div>
-    <div><strong>55%</strong><span>lower price-prediction error after QLoRA fine-tuning of <span style="white-space:nowrap">Llama-3.2-3B</span></span></div>
-    <div><strong>338</strong><span>patient cases curated into one multimodal 3D imaging dataset</span></div>
-  </div>
-</section>
 
 <section class="band" id="projects">
   <div class="wrap">
@@ -203,26 +191,6 @@
         </div>
       </article>
 
-      <article class="item">
-        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Robots moving around a circular perimeter">
-          <rect width="240" height="160" fill="#1772d0"/>
-          <circle cx="120" cy="80" r="54" fill="none" stroke="#ffc46b" stroke-width="4" stroke-dasharray="6 8"/>
-          <circle cx="120" cy="80" r="16" fill="#a9d0f5"/>
-          <circle cx="120" cy="80" r="6" fill="#0f4f91"/>
-          <g fill="#f09228">
-            <rect x="108" y="14" width="24" height="18" rx="4"/><rect x="164" y="68" width="24" height="18" rx="4"/>
-            <rect x="108" y="128" width="24" height="18" rx="4"/><rect x="52" y="68" width="24" height="18" rx="4"/>
-          </g>
-          <g fill="#fff"><circle cx="114" cy="23" r="3"/><circle cx="170" cy="77" r="3"/><circle cx="114" cy="137" r="3"/><circle cx="58" cy="77" r="3"/></g>
-        </svg></div>
-        <div>
-          <h3>Vision-Based Robot Formation Control</h3>
-          <div class="when">2017</div>
-          <p>A real-time vision feedback controller that detected circular targets and coordinated several robots to move in sync along a moving perimeter.</p>
-          <ul class="tags"><li>OpenCV</li><li>Real-time computer vision</li><li>Robotics</li></ul>
-        </div>
-      </article>
-
     </div>
   </div>
 </section>
@@ -231,25 +199,6 @@
   <div class="wrap">
     <h2>Research</h2>
     <div class="items">
-
-      <article class="item paper">
-        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Noise turning into a scan slice">
-          <rect width="240" height="160" fill="#0f4f91"/>
-          <g fill="#a9d0f5">
-            <circle cx="24" cy="30" r="3"/><circle cx="40" cy="52" r="4"/><circle cx="22" cy="78" r="3"/><circle cx="44" cy="96" r="5"/><circle cx="26" cy="122" r="3"/><circle cx="56" cy="128" r="3"/>
-            <circle cx="62" cy="34" r="3"/><circle cx="70" cy="70" r="4"/><circle cx="60" cy="104" r="3"/><circle cx="84" cy="48" r="3" opacity=".7"/><circle cx="88" cy="118" r="3" opacity=".7"/><circle cx="98" cy="82" r="3" opacity=".5"/>
-          </g>
-          <ellipse cx="168" cy="80" rx="52" ry="58" fill="#1772d0" stroke="#ffc46b" stroke-width="7"/>
-          <ellipse cx="168" cy="84" rx="34" ry="40" fill="#a9d0f5"/>
-          <path d="M146 92q22 18 44 0" stroke="#f09228" stroke-width="7" fill="none" stroke-linecap="round"/>
-          <circle cx="156" cy="70" r="6" fill="#0f4f91"/><circle cx="180" cy="70" r="6" fill="#0f4f91"/>
-        </svg></div>
-        <div>
-          <h3>Diffusion-based image synthesis for deformable MRI-to-CBCT registration in head and neck radiotherapy <span class="badge">Under review</span></h3>
-          <div class="when">Medical Physics</div>
-          <p>Uses diffusion-generated synthetic images to bridge the gap between MRI and cone-beam CT, so the two can be aligned more accurately when radiotherapy plans are adapted during treatment.</p>
-        </div>
-      </article>
 
       <article class="item paper">
         <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="A thesis document beside a scan slice">
@@ -326,11 +275,50 @@
           <path d="M140 60l36-20 36 20-36 20z" fill="#0f4f91"/>
         </svg></div>
         <div>
-          <h3>Multimodal imaging data pipeline</h3>
+          <h3><a href="https://github.com/shsargordi/DICOM-to-NIFTI-">Multimodal imaging data pipeline: DICOM to NIfTI</a></h3>
           <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
           <p>Built an end-to-end pipeline that converts DICOM CT, CBCT, MRI, segmentations and dose plans to NIfTI, standardises intensity and geometry, and aligns every modality into one reference space. Quality control kept SSIM at 0.88 or above, giving clean, consistent inputs for modelling and evaluation.</p>
-          <ul class="tags"><li>SimpleITK</li><li>NiBabel</li><li>TorchIO</li><li>TotalSegmentator</li><li>3D Slicer</li></ul>
-          <div class="links"><a href="https://github.com/shsargordi/DICOM-to-NIFTI-">DICOM to NIfTI</a><a href="https://github.com/shsargordi/CT-segmentation-with-TotalSegmentator">CT segmentation</a></div>
+          <ul class="tags"><li>SimpleITK</li><li>NiBabel</li><li>TorchIO</li><li>3D Slicer</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/DICOM-to-NIFTI-">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="A CT slice with coloured organ masks">
+          <rect width="240" height="160" fill="#0f4f91"/>
+          <ellipse cx="120" cy="80" rx="62" ry="66" fill="#1772d0"/>
+          <ellipse cx="120" cy="80" rx="58" ry="62" fill="none" stroke="#fff" stroke-width="6"/>
+          <ellipse cx="120" cy="84" rx="40" ry="44" fill="#a9d0f5"/>
+          <ellipse cx="102" cy="74" rx="14" ry="18" fill="#f09228" opacity=".9"/>
+          <ellipse cx="140" cy="74" rx="14" ry="18" fill="#ffc46b" opacity=".9"/>
+          <path d="M106 104q14 10 28 0v12q-14 8-28 0z" fill="#f09228"/>
+          <rect x="114" y="88" width="12" height="12" rx="3" fill="#fff"/>
+        </svg></div>
+        <div>
+          <h3><a href="https://github.com/shsargordi/CT-segmentation-with-TotalSegmentator">CT segmentation with TotalSegmentator</a></h3>
+          <div class="when">MedICAL Team, Polytechnique Montréal and CRCHUM, 2023–2026</div>
+          <p>Code and scripts for head and neck CT segmentation with TotalSegmentator, generating anatomical masks for each patient.</p>
+          <ul class="tags"><li>TotalSegmentator</li><li>CT</li><li>Segmentation</li><li>Python</li></ul>
+          <div class="links"><a href="https://github.com/shsargordi/CT-segmentation-with-TotalSegmentator">Code</a></div>
+        </div>
+      </article>
+
+      <article class="item paper">
+        <div class="thumb"><svg viewBox="0 0 240 160" role="img" aria-label="Noise turning into a scan slice">
+          <rect width="240" height="160" fill="#0f4f91"/>
+          <g fill="#a9d0f5">
+            <circle cx="24" cy="30" r="3"/><circle cx="40" cy="52" r="4"/><circle cx="22" cy="78" r="3"/><circle cx="44" cy="96" r="5"/><circle cx="26" cy="122" r="3"/><circle cx="56" cy="128" r="3"/>
+            <circle cx="62" cy="34" r="3"/><circle cx="70" cy="70" r="4"/><circle cx="60" cy="104" r="3"/><circle cx="84" cy="48" r="3" opacity=".7"/><circle cx="88" cy="118" r="3" opacity=".7"/><circle cx="98" cy="82" r="3" opacity=".5"/>
+          </g>
+          <ellipse cx="168" cy="80" rx="52" ry="58" fill="#1772d0" stroke="#ffc46b" stroke-width="7"/>
+          <ellipse cx="168" cy="84" rx="34" ry="40" fill="#a9d0f5"/>
+          <path d="M146 92q22 18 44 0" stroke="#f09228" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <circle cx="156" cy="70" r="6" fill="#0f4f91"/><circle cx="180" cy="70" r="6" fill="#0f4f91"/>
+        </svg></div>
+        <div>
+          <h3>Diffusion-based image synthesis for deformable MRI-to-CBCT registration in head and neck radiotherapy <span class="badge">Under review</span></h3>
+          <div class="when">Medical Physics</div>
+          <p>Uses diffusion-generated synthetic images to bridge the gap between MRI and cone-beam CT, so the two can be aligned more accurately when radiotherapy plans are adapted during treatment.</p>
         </div>
       </article>
 
@@ -417,11 +405,6 @@
         <a href="https://www.linkedin.com/in/shima-sargordi-6486597a" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zm1.8 13.1H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
         <a href="mailto:sh.sargordi@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.6V17h16V7.6l-8 5.6-8-5.6zM6 7l6 4.2L18 7H6z"/></svg></a>
       </div>
-    </div>
-    <div>
-      <h3>Curriculum vitae</h3>
-      <p>The full CV as a PDF.</p>
-      <p><a href="cv.pdf">Download CV</a></p>
     </div>
     <p class="fine">© 2026 Shima Sargordi</p>
   </div>
